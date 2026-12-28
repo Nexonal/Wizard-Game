@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9a18e7efaf369224db49b2f20bc276e2
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - fireSprite: {fileID: -7963811394816374301, guid: 78c629b2620d1694894cf595a9b9510c, type: 3}
+  - waterSprite: {fileID: -1924302786334440518, guid: df51cd2e12223724fb0a0585c206976f, type: 3}
+  - earthSprite: {fileID: -4407745785035170340, guid: 88425ef79ad1a3946bb7f41c41a4a271, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

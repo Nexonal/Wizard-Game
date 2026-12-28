@@ -1,0 +1,1092 @@
+fileFormatVersion: 2
+guid: 55c39d7af32c0e84cb33b31ece7c9060
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5279016809330255224
+    second: EARTHQUAKE_2 (1)_0
+  - first:
+      213: 8530774211954541312
+    second: EARTHQUAKE_2 (1)_1
+  - first:
+      213: 5340023071826057725
+    second: EARTHQUAKE_2 (1)_2
+  - first:
+      213: 1606596458239484792
+    second: EARTHQUAKE_2 (1)_3
+  - first:
+      213: -3634344529200051703
+    second: EARTHQUAKE_2 (1)_4
+  - first:
+      213: -824424703195761620
+    second: EARTHQUAKE_2 (1)_5
+  - first:
+      213: 7209013425349757364
+    second: EARTHQUAKE_2 (1)_6
+  - first:
+      213: -2607395105964230442
+    second: EARTHQUAKE_2 (1)_7
+  - first:
+      213: 5535551738459847069
+    second: EARTHQUAKE_2 (1)_8
+  - first:
+      213: -4675513819596507089
+    second: EARTHQUAKE_2 (1)_9
+  - first:
+      213: -6993726274878262478
+    second: EARTHQUAKE_2 (1)_10
+  - first:
+      213: 7246621557463394498
+    second: EARTHQUAKE_2 (1)_11
+  - first:
+      213: 5577400552348214777
+    second: EARTHQUAKE_2 (1)_12
+  - first:
+      213: -7981545818925082117
+    second: EARTHQUAKE_2 (1)_13
+  - first:
+      213: 5795963074580418881
+    second: EARTHQUAKE_2 (1)_14
+  - first:
+      213: -6720541091526790426
+    second: EARTHQUAKE_2 (1)_15
+  - first:
+      213: 4494473559191979942
+    second: EARTHQUAKE_2 (1)_16
+  - first:
+      213: 8855147347408103250
+    second: EARTHQUAKE_2 (1)_17
+  - first:
+      213: -6483910328372995246
+    second: EARTHQUAKE_2 (1)_18
+  - first:
+      213: 5905302622274597507
+    second: EARTHQUAKE_2 (1)_19
+  - first:
+      213: 7932579849796318145
+    second: EARTHQUAKE_2 (1)_20
+  - first:
+      213: -1687940802715065740
+    second: EARTHQUAKE_2 (1)_21
+  - first:
+      213: -1947516564696699214
+    second: EARTHQUAKE_2 (1)_22
+  - first:
+      213: 5520002264343210938
+    second: EARTHQUAKE_2 (1)_23
+  - first:
+      213: 219596654710986724
+    second: EARTHQUAKE_2 (1)_24
+  - first:
+      213: -4986658046478633111
+    second: EARTHQUAKE_2 (1)_25
+  - first:
+      213: -3592385819049232340
+    second: EARTHQUAKE_2 (1)_26
+  - first:
+      213: -5775097039649001047
+    second: EARTHQUAKE_2 (1)_27
+  - first:
+      213: 3380240149568032410
+    second: EARTHQUAKE_2 (1)_28
+  - first:
+      213: -4541937324961187498
+    second: EARTHQUAKE_2 (1)_29
+  - first:
+      213: 9100587445802274561
+    second: EARTHQUAKE_2 (1)_30
+  - first:
+      213: -2413927121054374272
+    second: EARTHQUAKE_2 (1)_31
+  - first:
+      213: 6362739780545372369
+    second: EARTHQUAKE_2 (1)_32
+  - first:
+      213: -2445854352824411554
+    second: EARTHQUAKE_2 (1)_33
+  - first:
+      213: -6989895923803749242
+    second: EARTHQUAKE_2 (1)_34
+  - first:
+      213: 1593370290477835613
+    second: EARTHQUAKE_2 (1)_35
+  - first:
+      213: -3707550919171659231
+    second: EARTHQUAKE_2 (1)_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 788
+        height: 800
+      alignment: 9
+      pivot: {x: 0.5072517, y: 0.5657974}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 875227391d5d24940800000000000000
+      internalID: 5279016809330255224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 634
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0030d92a2f5636670800000000000000
+      internalID: 8530774211954541312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_2
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 1
+        width: 700
+        height: 797
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df91590f0b29b1a40800000000000000
+      internalID: 5340023071826057725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_3
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 568
+        width: 62
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873e3c677f6cb4610800000000000000
+      internalID: 1606596458239484792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 398
+        width: 77
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a85a108e6309dc0800000000000000
+      internalID: -3634344529200051703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_5
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 548
+        width: 30
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24b5f5b91e0f84f0800000000000000
+      internalID: -824424703195761620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_6
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 419
+        width: 82
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b98efee38f8b0460800000000000000
+      internalID: 7209013425349757364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_7
+      rect:
+        serializedVersion: 2
+        x: 757
+        y: 463
+        width: 37
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8f8e737fba0dbd0800000000000000
+      internalID: -2607395105964230442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_8
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 452
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d99f1be3afa32dc40800000000000000
+      internalID: 5535551738459847069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_9
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 446
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f283588f3fc3d1fb0800000000000000
+      internalID: -4675513819596507089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_10
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 376
+        width: 69
+        height: 69
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233b091e10b41fe90800000000000000
+      internalID: -6993726274878262478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_11
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 433
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c82b4a89eb219460800000000000000
+      internalID: 7246621557463394498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_12
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 418
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f568c48048e66d40800000000000000
+      internalID: 5577400552348214777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 341
+        width: 54
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf95770ad5adb3190800000000000000
+      internalID: -7981545818925082117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_14
+      rect:
+        serializedVersion: 2
+        x: 791
+        y: 402
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14195af35b56f6050800000000000000
+      internalID: 5795963074580418881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_15
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 339
+        width: 20
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e23125fb77dbb2a0800000000000000
+      internalID: -6720541091526790426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_16
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 359
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7060ca3e39f5e30800000000000000
+      internalID: 4494473559191979942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_17
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 349
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 257a00c889dc3ea70800000000000000
+      internalID: 8855147347408103250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_18
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 325
+        width: 40
+        height: 72
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b57d9d8e58406a0800000000000000
+      internalID: -6483910328372995246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_19
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 347
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3823cd38279d3f150800000000000000
+      internalID: 5905302622274597507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_20
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 260
+        width: 30
+        height: 88
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3f783485f261e60800000000000000
+      internalID: 7932579849796318145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_21
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 334
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 472e74478ca3398e0800000000000000
+      internalID: -1687940802715065740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_22
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 332
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be6017b00809f4e0800000000000000
+      internalID: -1947516564696699214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_23
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 291
+        width: 40
+        height: 54
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb678d20dcfa9c40800000000000000
+      internalID: 5520002264343210938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_24
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 312
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e799e57ef92c0300800000000000000
+      internalID: 219596654710986724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_25
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 319
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9673c4b5de4dbcab0800000000000000
+      internalID: -4986658046478633111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_26
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 245
+        width: 65
+        height: 64
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c287b6f7128452ec0800000000000000
+      internalID: -3592385819049232340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_27
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 239
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1bf4817dbbadfa0800000000000000
+      internalID: -5775097039649001047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_28
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 250
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e048ab18609ee20800000000000000
+      internalID: 3380240149568032410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_29
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 76
+        width: 203
+        height: 191
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 659b991311cc7f0c0800000000000000
+      internalID: -4541937324961187498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_30
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 230
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f8c62a018cb4e70800000000000000
+      internalID: 9100587445802274561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_31
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 210
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0866fdba212008ed0800000000000000
+      internalID: -2413927121054374272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_32
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 201
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d067a18e1efc4850800000000000000
+      internalID: 6362739780545372369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_33
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 211
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5ade8fbc649e0ed0800000000000000
+      internalID: -2445854352824411554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_34
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6840abcf0b6eefe90800000000000000
+      internalID: -6989895923803749242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_35
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 0
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55a79f46d9cc1610800000000000000
+      internalID: 1593370290477835613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EARTHQUAKE_2 (1)_36
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 0
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12aa91c15122c8cc0800000000000000
+      internalID: -3707550919171659231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4b505b2713b82834580777d9ce8a2824
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EARTHQUAKE_2 (1)_0: 5279016809330255224
+      EARTHQUAKE_2 (1)_1: 8530774211954541312
+      EARTHQUAKE_2 (1)_10: -6993726274878262478
+      EARTHQUAKE_2 (1)_11: 7246621557463394498
+      EARTHQUAKE_2 (1)_12: 5577400552348214777
+      EARTHQUAKE_2 (1)_13: -7981545818925082117
+      EARTHQUAKE_2 (1)_14: 5795963074580418881
+      EARTHQUAKE_2 (1)_15: -6720541091526790426
+      EARTHQUAKE_2 (1)_16: 4494473559191979942
+      EARTHQUAKE_2 (1)_17: 8855147347408103250
+      EARTHQUAKE_2 (1)_18: -6483910328372995246
+      EARTHQUAKE_2 (1)_19: 5905302622274597507
+      EARTHQUAKE_2 (1)_2: 5340023071826057725
+      EARTHQUAKE_2 (1)_20: 7932579849796318145
+      EARTHQUAKE_2 (1)_21: -1687940802715065740
+      EARTHQUAKE_2 (1)_22: -1947516564696699214
+      EARTHQUAKE_2 (1)_23: 5520002264343210938
+      EARTHQUAKE_2 (1)_24: 219596654710986724
+      EARTHQUAKE_2 (1)_25: -4986658046478633111
+      EARTHQUAKE_2 (1)_26: -3592385819049232340
+      EARTHQUAKE_2 (1)_27: -5775097039649001047
+      EARTHQUAKE_2 (1)_28: 3380240149568032410
+      EARTHQUAKE_2 (1)_29: -4541937324961187498
+      EARTHQUAKE_2 (1)_3: 1606596458239484792
+      EARTHQUAKE_2 (1)_30: 9100587445802274561
+      EARTHQUAKE_2 (1)_31: -2413927121054374272
+      EARTHQUAKE_2 (1)_32: 6362739780545372369
+      EARTHQUAKE_2 (1)_33: -2445854352824411554
+      EARTHQUAKE_2 (1)_34: -6989895923803749242
+      EARTHQUAKE_2 (1)_35: 1593370290477835613
+      EARTHQUAKE_2 (1)_36: -3707550919171659231
+      EARTHQUAKE_2 (1)_4: -3634344529200051703
+      EARTHQUAKE_2 (1)_5: -824424703195761620
+      EARTHQUAKE_2 (1)_6: 7209013425349757364
+      EARTHQUAKE_2 (1)_7: -2607395105964230442
+      EARTHQUAKE_2 (1)_8: 5535551738459847069
+      EARTHQUAKE_2 (1)_9: -4675513819596507089
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

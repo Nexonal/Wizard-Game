@@ -1,0 +1,184 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &767370530984483274
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -4817356205992296897, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_SpriteTilingProperty.pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -4817356205992296897, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_SpriteTilingProperty.pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -4817356205992296897, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 1.56
+      objectReference: {fileID: 0}
+    - target: {fileID: -4817356205992296897, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -3378210818977569338, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: maxHealth
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: -3378210818977569338, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: sfxDamage
+      value: 
+      objectReference: {fileID: 8300000, guid: 5ee7864e4ca6774408354795a7c19f1c, type: 3}
+    - target: {fileID: -3378210818977569338, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: currentHealth
+      value: 500
+      objectReference: {fileID: 0}
+    - target: {fileID: -2343306980710040590, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_Mass
+      value: 5000
+      objectReference: {fileID: 0}
+    - target: {fileID: 4339679857003472539, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_Value
+      value: 5000
+      objectReference: {fileID: 0}
+    - target: {fileID: 4339679857003472539, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_MaxValue
+      value: 5000
+      objectReference: {fileID: 0}
+    - target: {fileID: 4751653732297459248, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_Name
+      value: BOSS Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 4855868295406660200, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 4855868295406660200, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 4855868295406660200, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 23.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4855868295406660200, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -37.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4855868295406660200, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4855868295406660200, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4855868295406660200, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4855868295406660200, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4855868295406660200, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4855868295406660200, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4855868295406660200, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4855868295406660200, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5046814168838001774, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_SpriteTilingProperty.pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5046814168838001774, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_SpriteTilingProperty.pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5046814168838001774, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.x
+      value: 1.56
+      objectReference: {fileID: 0}
+    - target: {fileID: 5046814168838001774, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_SpriteTilingProperty.oldSize.y
+      value: 1.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7856167113927037243, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7856167113927037243, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9002186677530621693, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -635840385952396195, guid: a7337e337f6a8ac4a8bb562b8de9eee3, type: 3}
+    - target: {fileID: 9002186677530621693, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9002186677530621693, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9002186677530621693, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: -6754892029075720178, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 4751653732297459248, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6805141702220413426}
+  m_SourcePrefab: {fileID: 100100000, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+--- !u!1 &5428944809296470010 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4751653732297459248, guid: ef210aa75860e0c468407d43d296cec5, type: 3}
+  m_PrefabInstance: {fileID: 767370530984483274}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6805141702220413426
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5428944809296470010}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8eef184d3c9ccd64a81c059f6dc879fc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BossAI
+  player: {fileID: 0}
+  moveSpeed: 5
+  stopDistance: 5
+  maxHealth: 5000
+  basicProjectilePrefab: {fileID: 1546760396782794440, guid: 67092b905a7409a4a873aa891314ce40, type: 3}
+  basicFireRate: 0.8
+  basicProjectileSpeed: 6
+  superAttackCooldown: 10
+  attackCooldown: 4
+  aoeRadius: 30
+  aoeDamage: 20
+  aoeParticleEffect: {fileID: 5526246209163174995, guid: 2f13ff46f12cade47aabb26699e0765d, type: 3}
+  projectilePrefab: {fileID: 1546760396782794440, guid: 67092b905a7409a4a873aa891314ce40, type: 3}
+  projectileCount: 20
+  projectileSpeed: 5
+  healAmount: 50
